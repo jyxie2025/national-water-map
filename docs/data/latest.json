@@ -4,12 +4,12 @@
   "records": [
     {
       "station_id": "1405",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "加积(二)",
       "basin": "万泉河",
       "river": "万泉河",
       "admin_region": "海南",
-      "water_level_m": 1.81,
+      "water_level_m": 1.6,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -328,7 +328,7 @@
       "basin": "南渡江",
       "river": "南渡江",
       "admin_region": "海南",
-      "water_level_m": 8.16,
+      "water_level_m": 8.17,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -356,12 +356,12 @@
     },
     {
       "station_id": "1404",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "三滩",
       "basin": "南渡江",
       "river": "新吴溪",
       "admin_region": "海南",
-      "water_level_m": 22.93,
+      "water_level_m": 22.84,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -961,12 +961,12 @@
     },
     {
       "station_id": "1300",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "梅港",
       "basin": "弋阳以下",
       "river": "信江",
       "admin_region": "江西",
-      "water_level_m": 20.52,
+      "water_level_m": 20.51,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -1148,12 +1148,12 @@
     },
     {
       "station_id": "77",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "晨明",
       "basin": "松花江",
       "river": "汤旺河",
       "admin_region": "黑龙江",
-      "water_level_m": 132.57,
+      "water_level_m": 132.53,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -7550,12 +7550,12 @@
     },
     {
       "station_id": "749",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "峨边",
       "basin": "长江",
       "river": "大渡河",
       "admin_region": "四川",
-      "water_level_m": 529.57,
+      "water_level_m": 529.75,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -12808,7 +12808,7 @@
     },
     {
       "station_id": "1360",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "陵水",
       "basin": "陵水河",
       "river": "陵水河",
@@ -13226,40 +13226,40 @@
     },
     {
       "station_id": "484",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "北望",
       "basin": "黄河",
       "river": "大汶河",
       "admin_region": "山东",
-      "water_level_m": 107.93,
+      "water_level_m": 107.99,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
     {
       "station_id": "485",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "大汶口",
       "basin": "黄河",
       "river": "大汶河",
       "admin_region": "山东",
-      "water_level_m": 92.71,
+      "water_level_m": 92.7,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
     {
       "station_id": "615",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "戴村坝",
       "basin": "黄河",
       "river": "大汶河",
       "admin_region": "山东",
-      "water_level_m": 40.09,
+      "water_level_m": 40.17,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
     {
       "station_id": "487",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "楼德",
       "basin": "黄河",
       "river": "大汶河南支",
@@ -13666,12 +13666,12 @@
     },
     {
       "station_id": "566",
-      "datetime": "2026-12-04T08:00:00+08:00",
+      "datetime": "2026-12-05T08:00:00+08:00",
       "station": "赵城",
       "basin": "黄河",
       "river": "汾河",
       "admin_region": "山西",
-      "water_level_m": 472.8,
+      "water_level_m": 472.84,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
