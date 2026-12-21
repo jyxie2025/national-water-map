@@ -2033,7 +2033,7 @@
       "basin": "海河",
       "river": "桃河",
       "admin_region": "山西",
-      "water_level_m": 676.53,
+      "water_level_m": 676.43,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2435,14 +2435,14 @@
     },
     {
       "station_id": "248",
-      "datetime": "2026-12-18T08:00:00+08:00",
+      "datetime": "2026-12-21T08:00:00+08:00",
       "station": "南庄",
       "basin": "海河",
       "river": "滹沱河",
       "admin_region": "山西",
-      "water_level_m": 599.28,
+      "water_level_m": 599.24,
       "alert_level_m": 0.0,
-      "reading_status": "stale"
+      "reading_status": "current"
     },
     {
       "station_id": "249",
@@ -5201,18 +5201,18 @@
       "basin": "珠江",
       "river": "浔江",
       "admin_region": "广西",
-      "water_level_m": 20.67,
+      "water_level_m": 20.15,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
     {
       "station_id": "1264",
-      "datetime": "2026-12-20T08:00:00+08:00",
+      "datetime": "2026-12-21T08:00:00+08:00",
       "station": "富乐",
       "basin": "珠江",
       "river": "浪溪河",
       "admin_region": "广西",
-      "water_level_m": 153.08,
+      "water_level_m": 152.99,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -10234,12 +10234,12 @@
     },
     {
       "station_id": "811",
-      "datetime": "2026-12-20T08:00:00+08:00",
+      "datetime": "2026-12-21T08:00:00+08:00",
       "station": "长滩桥",
       "basin": "长江",
       "river": "肖溪河(东滩河）",
       "admin_region": "四川",
-      "water_level_m": 260.55,
+      "water_level_m": 260.67,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -13165,7 +13165,7 @@
       "basin": "黄河",
       "river": "周河",
       "admin_region": "陕西",
-      "water_level_m": 1217.33,
+      "water_level_m": 1216.03,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
