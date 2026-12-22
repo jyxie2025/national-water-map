@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:00:00+08:00",
+  "generated_at": "2026-12-22T08:00:00+08:00",
   "source": "http://xxfb.mwr.cn/sq_djdh.html",
   "records": [
     {
@@ -587,12 +587,12 @@
     },
     {
       "station_id": "214",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "凌海",
       "basin": "大凌河",
       "river": "大凌河",
       "admin_region": "辽宁",
-      "water_level_m": 16.68,
+      "water_level_m": 16.69,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -1676,7 +1676,7 @@
     },
     {
       "station_id": "301",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "北河店",
       "basin": "海河",
       "river": "南拒马河",
@@ -1874,12 +1874,12 @@
     },
     {
       "station_id": "231",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "东方机站",
       "basin": "海河",
       "river": "孝义河",
       "admin_region": "河北",
-      "water_level_m": 7.05,
+      "water_level_m": 7.07,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2061,7 +2061,7 @@
     },
     {
       "station_id": "203",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "石匣里（二）",
       "basin": "海河",
       "river": "桑干河",
@@ -2160,12 +2160,12 @@
     },
     {
       "station_id": "227",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "新乐(三)",
       "basin": "海河",
       "river": "沙河",
       "admin_region": "河北",
-      "water_level_m": 60.43,
+      "water_level_m": 60.44,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2226,7 +2226,7 @@
     },
     {
       "station_id": "206",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "响水堡（河道）",
       "basin": "海河",
       "river": "洋河",
@@ -2303,12 +2303,12 @@
     },
     {
       "station_id": "232",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "北辛店",
       "basin": "海河",
       "river": "清水河",
       "admin_region": "河北",
-      "water_level_m": 12.26,
+      "water_level_m": 12.28,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2402,12 +2402,12 @@
     },
     {
       "station_id": "216",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "滦县",
       "basin": "海河",
       "river": "滦河",
       "admin_region": "河北",
-      "water_level_m": 19.88,
+      "water_level_m": 19.81,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2523,7 +2523,7 @@
     },
     {
       "station_id": "426",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "观台(河)",
       "basin": "海河",
       "river": "漳河",
@@ -2534,7 +2534,7 @@
     },
     {
       "station_id": "242",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "下会",
       "basin": "海河",
       "river": "潮河",
@@ -2589,23 +2589,23 @@
     },
     {
       "station_id": "313",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "北郭村",
       "basin": "海河",
       "river": "潴龙河",
       "admin_region": "河北",
-      "water_level_m": 22.66,
+      "water_level_m": 22.68,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
     {
       "station_id": "223",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "团丁庄",
       "basin": "海河",
       "river": "潴龙河",
       "admin_region": "河北",
-      "water_level_m": 7.48,
+      "water_level_m": 7.5,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2644,7 +2644,7 @@
     },
     {
       "station_id": "235",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "徐水国平",
       "basin": "海河",
       "river": "瀑河",
@@ -2666,7 +2666,7 @@
     },
     {
       "station_id": "306",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "东茨村",
       "basin": "海河",
       "river": "白沟河",
@@ -2688,12 +2688,12 @@
     },
     {
       "station_id": "239",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "张家坟",
       "basin": "海河",
       "river": "白河",
       "admin_region": "北京",
-      "water_level_m": 182.14,
+      "water_level_m": 182.13,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -2974,7 +2974,7 @@
     },
     {
       "station_id": "638",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "孙庄 （二）",
       "basin": "淮河",
       "river": "万福河",
@@ -3007,12 +3007,12 @@
     },
     {
       "station_id": "639",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "鱼台",
       "basin": "淮河",
       "river": "东鱼河",
       "admin_region": "山东",
-      "water_level_m": 34.5,
+      "water_level_m": 34.51,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -3205,12 +3205,12 @@
     },
     {
       "station_id": "621",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "后营",
       "basin": "淮河",
       "river": "大运河",
       "admin_region": "山东",
-      "water_level_m": 34.88,
+      "water_level_m": 34.89,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -3227,12 +3227,12 @@
     },
     {
       "station_id": "782",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "运河",
       "basin": "淮河",
       "river": "大运河",
       "admin_region": "江苏",
-      "water_level_m": 23.2,
+      "water_level_m": 23.23,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -3315,7 +3315,7 @@
     },
     {
       "station_id": "762",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "微山",
       "basin": "淮河",
       "river": "微山湖",
@@ -3326,7 +3326,7 @@
     },
     {
       "station_id": "625",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "韩庄(微)",
       "basin": "淮河",
       "river": "微山湖",
@@ -3645,12 +3645,12 @@
     },
     {
       "station_id": "630",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "波罗树",
       "basin": "淮河",
       "river": "泗河",
       "admin_region": "山东",
-      "water_level_m": 35.93,
+      "water_level_m": 35.92,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -3788,7 +3788,7 @@
     },
     {
       "station_id": "628",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "黄庄",
       "basin": "淮河",
       "river": "洸府河",
@@ -4096,7 +4096,7 @@
     },
     {
       "station_id": "623",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "马口",
       "basin": "淮河",
       "river": "独山湖",
@@ -4129,12 +4129,12 @@
     },
     {
       "station_id": "631",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "马楼",
       "basin": "淮河",
       "river": "白马河",
       "admin_region": "山东",
-      "water_level_m": 4.92,
+      "water_level_m": 4.93,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -4426,7 +4426,7 @@
     },
     {
       "station_id": "506",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "黄台桥",
       "basin": "淮诃",
       "river": "小清河",
@@ -4587,7 +4587,7 @@
       "admin_region": "贵州",
       "water_level_m": 1213.06,
       "alert_level_m": 0.0,
-      "reading_status": "current"
+      "reading_status": "stale"
     },
     {
       "station_id": "1254",
@@ -5324,7 +5324,7 @@
       "admin_region": "广西",
       "water_level_m": 62.29,
       "alert_level_m": 0.0,
-      "reading_status": "current"
+      "reading_status": "stale"
     },
     {
       "station_id": "1368",
@@ -5933,7 +5933,7 @@
     },
     {
       "station_id": "148",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "朝阳",
       "basin": "辽河",
       "river": "大凌河",
@@ -6153,7 +6153,7 @@
     },
     {
       "station_id": "194",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "沈阳",
       "basin": "辽河",
       "river": "浑河",
@@ -6450,7 +6450,7 @@
     },
     {
       "station_id": "181",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "铁岭",
       "basin": "辽河",
       "river": "辽河",
@@ -7891,12 +7891,12 @@
     },
     {
       "station_id": "726",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "镇江关",
       "basin": "长江",
       "river": "岷江",
       "admin_region": "四川",
-      "water_level_m": 2450.28,
+      "water_level_m": 2450.29,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -9277,12 +9277,12 @@
     },
     {
       "station_id": "802",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "三汇",
       "basin": "长江",
       "river": "渠江",
       "admin_region": "四川",
-      "water_level_m": 243.47,
+      "water_level_m": 243.5,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -9915,7 +9915,7 @@
     },
     {
       "station_id": "735",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "杨柳坪",
       "basin": "长江",
       "river": "白沙河",
@@ -11466,7 +11466,7 @@
     },
     {
       "station_id": "792",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "剑阁（二）",
       "basin": "长江",
       "river": "闻溪河",
@@ -14370,7 +14370,7 @@
     },
     {
       "station_id": "483",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "station": "莱芜",
       "basin": "黄河",
       "river": "牟汶河",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:00:00+08:00",
+  "generated_at": "2026-12-22T08:00:00+08:00",
   "records": [
     {
       "station_id": "1405",
@@ -1021,11 +1021,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 16.68,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 16.69,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "153",
@@ -2902,11 +2902,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 16.2,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "215",
@@ -3244,11 +3244,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 7.05,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 7.07,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "270",
@@ -3567,11 +3567,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 809.78,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "201",
@@ -3738,11 +3738,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 60.43,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 60.44,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "225",
@@ -3852,11 +3852,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 554.66,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "321",
@@ -3985,11 +3985,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 12.26,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 12.28,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "211",
@@ -4156,11 +4156,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 19.88,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 19.81,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "167",
@@ -4365,11 +4365,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 144.46,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "242",
@@ -4384,11 +4384,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 173.74,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "185",
@@ -4479,11 +4479,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 22.66,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 22.68,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "223",
@@ -4498,11 +4498,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 7.48,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 7.5,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "222",
@@ -4574,11 +4574,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 11.63,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "253",
@@ -4612,11 +4612,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 20.09,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "183",
@@ -4650,11 +4650,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 182.14,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 182.13,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "279",
@@ -5144,11 +5144,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 34.85,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "608",
@@ -5201,11 +5201,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 34.5,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 34.51,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "600",
@@ -5543,11 +5543,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 34.88,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 34.89,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "626",
@@ -5581,11 +5581,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 23.2,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 23.23,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "582",
@@ -5733,11 +5733,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 32.64,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "625",
@@ -5752,11 +5752,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 32.63,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "677",
@@ -6303,11 +6303,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 35.93,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 35.92,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "596",
@@ -6550,11 +6550,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 35.46,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "532",
@@ -7082,11 +7082,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 34.71,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "550",
@@ -7139,11 +7139,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 4.92,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 4.93,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "648",
@@ -7652,11 +7652,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 23.91,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "158",
@@ -7921,7 +7921,7 @@
       "datetime": "2026-12-19T08:00:00+08:00",
       "water_level_m": 1213.06,
       "alert_level_m": 0.0,
-      "reading_status": "current",
+      "reading_status": "stale",
       "source_updated_at": "2026-12-19 15:40:21"
     },
     {
@@ -9194,7 +9194,7 @@
       "datetime": "2026-12-19T08:00:00+08:00",
       "water_level_m": 62.29,
       "alert_level_m": 0.0,
-      "reading_status": "current",
+      "reading_status": "stale",
       "source_updated_at": "2026-12-19 15:40:21"
     },
     {
@@ -10255,11 +10255,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 164.88,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "151",
@@ -10635,11 +10635,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 35.12,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "134",
@@ -11148,11 +11148,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "是",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 52.24,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "106",
@@ -13637,11 +13637,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 2450.28,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 2450.29,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "774",
@@ -16031,11 +16031,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
-      "water_level_m": 243.47,
+      "datetime": "2026-12-22T08:00:00+08:00",
+      "water_level_m": 243.5,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "1106",
@@ -17133,11 +17133,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 749.15,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "1039",
@@ -19812,11 +19812,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 459.69,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "975",
@@ -24828,11 +24828,11 @@
       "snap_source": "official_coordinate",
       "station_type": "river",
       "important_section": "否",
-      "datetime": "2026-12-21T08:00:00+08:00",
+      "datetime": "2026-12-22T08:00:00+08:00",
       "water_level_m": 179.0,
       "alert_level_m": 0.0,
       "reading_status": "current",
-      "source_updated_at": "2026-12-21 15:40:24"
+      "source_updated_at": "2026-12-22 08:00:50"
     },
     {
       "station_id": "474",
