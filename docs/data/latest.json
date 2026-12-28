@@ -6967,14 +6967,14 @@
     },
     {
       "station_id": "1007",
-      "datetime": "2026-12-22T08:00:00+08:00",
+      "datetime": "2026-12-28T08:00:00+08:00",
       "station": "高滩",
       "basin": "长江",
       "river": "任河",
       "admin_region": "陕西",
-      "water_level_m": 344.11,
+      "water_level_m": 342.89,
       "alert_level_m": 0.0,
-      "reading_status": "stale"
+      "reading_status": "current"
     },
     {
       "station_id": "842",
@@ -8292,7 +8292,7 @@
       "basin": "长江",
       "river": "梅川",
       "admin_region": "江西",
-      "water_level_m": 123.63,
+      "water_level_m": 123.65,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -9469,7 +9469,7 @@
       "basin": "长江",
       "river": "湘江",
       "admin_region": "湖南",
-      "water_level_m": 43.2,
+      "water_level_m": 43.19,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
