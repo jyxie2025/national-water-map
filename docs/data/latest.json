@@ -3568,12 +3568,12 @@
     },
     {
       "station_id": "673",
-      "datetime": "2026-12-28T08:00:00+08:00",
+      "datetime": "2026-12-29T08:00:00+08:00",
       "station": "漯河",
       "basin": "淮河",
       "river": "沙颍河",
       "admin_region": "河南",
-      "water_level_m": 56.32,
+      "water_level_m": 56.45,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -5289,7 +5289,7 @@
       "basin": "珠江",
       "river": "环江",
       "admin_region": "广西",
-      "water_level_m": 190.33,
+      "water_level_m": 190.34,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
