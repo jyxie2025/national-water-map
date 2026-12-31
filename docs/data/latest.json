@@ -6582,14 +6582,14 @@
     },
     {
       "station_id": "132",
-      "datetime": "2026-11-07T08:00:00+08:00",
+      "datetime": "2026-12-31T08:00:00+08:00",
       "station": "台河口",
       "basin": "辽河流域",
       "river": "西拉木伦河",
       "admin_region": "内蒙古",
-      "water_level_m": 325.37,
+      "water_level_m": -999.0,
       "alert_level_m": 0.0,
-      "reading_status": "stale"
+      "reading_status": "current"
     },
     {
       "station_id": "104",
@@ -11163,7 +11163,7 @@
       "basin": "长江",
       "river": "长江",
       "admin_region": "湖北",
-      "water_level_m": 169.35,
+      "water_level_m": 169.33,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -12758,7 +12758,7 @@
       "basin": "闽江",
       "river": "金溪",
       "admin_region": "福建",
-      "water_level_m": 207.71,
+      "water_level_m": 207.24,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -14056,7 +14056,7 @@
       "basin": "黄河",
       "river": "清水河",
       "admin_region": "宁夏",
-      "water_level_m": 1204.82,
+      "water_level_m": 1204.7,
       "alert_level_m": 0.0,
       "reading_status": "current"
     },
@@ -15437,7 +15437,7 @@
     },
     {
       "station_id": "85",
-      "datetime": "2026-12-30T08:00:00+08:00",
+      "datetime": "2026-12-31T08:00:00+08:00",
       "station": "察尔森",
       "basin": "黑龙江流域",
       "river": "洮儿河",
